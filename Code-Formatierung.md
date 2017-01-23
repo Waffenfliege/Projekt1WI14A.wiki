@@ -8,7 +8,7 @@ https://www.dropbox.com/s/zfwk5zrursn5vcb/formatting.xml?dl=0
 
 Datei in Eclipse importieren:
 
-Project - Properties - Java Code Style - Formatter - Configure Workspace Settings - Import & "DHBW" aktivieren/auswählen
+Project - Properties - Java Code Style - Formatter - Configure Workspace Settings - Import - "DHBW" aktivieren/auswählen
 
 
 Code formatieren:
